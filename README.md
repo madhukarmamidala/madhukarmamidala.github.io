@@ -1,6 +1,6 @@
 # Madhukar Mamidala — Portfolio
 
-Personal portfolio site built with plain HTML, CSS and JavaScript (no frameworks).
+Personal portfolio site built with plain HTML, CSS, and JavaScript (no frameworks).
 
 ## Files
 - `index.html` — page content
@@ -15,6 +15,3 @@ Personal portfolio site built with plain HTML, CSS and JavaScript (no frameworks
 3. Go to **Settings → Pages**, set Source to **Deploy from a branch**, Branch **main**, folder **/ (root)**, then Save.
 4. Wait 1–2 minutes, then open `https://madhukarmamidala.github.io`.
 
-## Before publishing
-- Replace `your.email@example.com` and `your-linkedin` in the Contact section.
-- Add your project repo links (most project cards point to your GitHub profile for now).
